@@ -1,0 +1,8 @@
+prefix=/usr/local
+
+Name: points_nav
+Description: Description of points_nav
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lpoints_nav
+Requires: roscpp

@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/ltq/catkin_ws/src/points_nav/build/devel/setup.sh
